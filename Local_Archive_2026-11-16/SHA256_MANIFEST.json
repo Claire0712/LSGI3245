@@ -1,0 +1,222 @@
+[
+  {
+    "path": "Group_Project/A_Canva_Data.png",
+    "bytes": 83078,
+    "sha256": "e839600ee595308f2e87c7ccceea8fa7f81c3f209d7efc1db60aeb3451522b98"
+  },
+  {
+    "path": "Group_Project/A_Canva_Research.png",
+    "bytes": 85024,
+    "sha256": "ae9405c8d562f2a59da9817c464f45830ba050ef2ad9ec9d68d991ab0ea7c5f4"
+  },
+  {
+    "path": "Group_Project/A_Canva_Updated_Overview.png",
+    "bytes": 112177,
+    "sha256": "46aed8b144ed7f4bae5eeb0669a0caa3cf49f4dd79a9a4df3ccf9c2062753890"
+  },
+  {
+    "path": "Group_Project/A_Canva_Workflow.png",
+    "bytes": 95762,
+    "sha256": "8908dd17a4397643f1b3a6e2fcfa582debdd9d4bbe6fadf4a0b5dba69b857900"
+  },
+  {
+    "path": "Group_Project/A_Deliverables/README.md",
+    "bytes": 3383,
+    "sha256": "77574e9e24b76aadc3ed1ad812f57e382ec400d9ee80bfd21711ca9dc9f1ac51"
+  },
+  {
+    "path": "Group_Project/A_Deliverables/data/Facilities_A_handoff.csv",
+    "bytes": 52744,
+    "sha256": "2bd52e982a2f5075bb70c858f0213798b599781e770c8e2d909e0c8ab9a5700a"
+  },
+  {
+    "path": "Group_Project/A_Deliverables/data/badminton_cleaned.csv",
+    "bytes": 26681,
+    "sha256": "f6f8802e36d7edcc0893cab9dabbf6bd3ba177684677d11a94b481e6a8e3dc64"
+  },
+  {
+    "path": "Group_Project/A_Deliverables/data/basketball_cleaned.csv",
+    "bytes": 67789,
+    "sha256": "d8ebdb402dee0985984b2319cc26cb1dba8ed08e44362bb24c5c31b847066626"
+  },
+  {
+    "path": "Group_Project/A_Deliverables/data/source/badminton.csv",
+    "bytes": 21170,
+    "sha256": "4f08348713983f9b74fd27f56438111cfdb5316be9c2062b593dd83438d54da4"
+  },
+  {
+    "path": "Group_Project/A_Deliverables/data/source/basketball.csv",
+    "bytes": 52658,
+    "sha256": "608e9a26047f4e148c8cdc7a06edc7c1c86cc736e2258161ebd01a90bf4c166f"
+  },
+  {
+    "path": "Group_Project/A_Deliverables/data/source/district_provenance_D.json",
+    "bytes": 661,
+    "sha256": "88d0d02d9acdd0e2e6c1f5345a33dee895658599bb9b93368d4b59a269735979"
+  },
+  {
+    "path": "Group_Project/A_Deliverables/data/source/districts_D.geojson",
+    "bytes": 4344984,
+    "sha256": "0f20f75b7a68ad19870d4a5b5ca6487b10b23d3c682b23a233a37b353f87e3d3"
+  },
+  {
+    "path": "Group_Project/A_Deliverables/data/source_manifest.json",
+    "bytes": 2406,
+    "sha256": "54c92fecfab76729e53b5c17b5f2819b2c50b7227a537fafd40f3824b9218a51"
+  },
+  {
+    "path": "Group_Project/A_Deliverables/docs/Research_and_Methods.md",
+    "bytes": 5197,
+    "sha256": "31df58ca583f888a598b41432ff0462035477c161d09ef09d86c1d73865d5e22"
+  },
+  {
+    "path": "Group_Project/A_Deliverables/presentation/A_Opening_and_Integration.md",
+    "bytes": 5560,
+    "sha256": "d009b20b87798cc9967d656ceb66f21db3275e7c379fad71a705871905793aac"
+  },
+  {
+    "path": "Group_Project/A_Deliverables/results/cleaning_summary.csv",
+    "bytes": 114,
+    "sha256": "46a8968ed30f5b6d0041e92d00ac39ab439bc704264c4d6b5838c3970230d956"
+  },
+  {
+    "path": "Group_Project/A_Deliverables/results/quality_issues.csv",
+    "bytes": 13389,
+    "sha256": "8ba8a799545ecb81d7972eaba93714938081ab21ce6aed3db08eb3b69a0dea13"
+  },
+  {
+    "path": "Group_Project/A_Deliverables/results/rejected_rows.csv",
+    "bytes": 34,
+    "sha256": "6d361e8d011a6529cbdeef6ccad085db76280afe2bf349d72ef940da26ff1d63"
+  },
+  {
+    "path": "Group_Project/A_Deliverables/results/validation.json",
+    "bytes": 293,
+    "sha256": "c78a9fc2a1b378b4f470c725283f89448681bd194178dea62b67716fcafcc6b5"
+  },
+  {
+    "path": "Group_Project/A_Deliverables/scripts/clean_a.py",
+    "bytes": 5269,
+    "sha256": "9ad5f6eca1d22c5b634ed84d1e9b31906cc8920746906fa9de17e8efaef38dc8"
+  },
+  {
+    "path": "Group_Project/B_Canva_Audit.png",
+    "bytes": 99462,
+    "sha256": "d7a933f66ebc9731d793fbc84b53762f515c18b0e618f0fff7bf1688b644d9a5"
+  },
+  {
+    "path": "Group_Project/B_Canva_Cleaning.png",
+    "bytes": 96889,
+    "sha256": "ed8461a1991fb879d25e1340f4c1cac15da435be9d2388f3de75e82e97f5058c"
+  },
+  {
+    "path": "Group_Project/B_Canva_Integration.png",
+    "bytes": 88721,
+    "sha256": "a4f39d0cb1408e500ff8d76e7bd94d85bdd0535267b86a995a0a96f115ebc713"
+  },
+  {
+    "path": "Group_Project/B_Canva_Overview.png",
+    "bytes": 121347,
+    "sha256": "69c51980071c6a9c39948529f55f8e226083a8faa37a8c40873638a17b96b503"
+  },
+  {
+    "path": "Group_Project/Canva_B_Pages_Removed.png",
+    "bytes": 108112,
+    "sha256": "f74ef307cf113d16f456ae7c7f4f9c4bd0fe6c0949bfe55af39bbbcf1fcd7b49"
+  },
+  {
+    "path": "Group_Project/Integrated_Presentation/.chart-data-4JpL5L/candidate.pptx",
+    "bytes": 81327,
+    "sha256": "566359931ca91eef9ab0dd24d178e202f5ce86b984c73eec2a54ba6ad84f6641"
+  },
+  {
+    "path": "Group_Project/Integrated_Presentation/.chart-data-4JpL5L/chart-data-snapshot.json",
+    "bytes": 1265,
+    "sha256": "eadd17d5efb0ba157988d986754c6f9c356924fd611daf551768118c08220932"
+  },
+  {
+    "path": "Group_Project/Integrated_Presentation/.chart-data-P0Ccha/candidate.pptx",
+    "bytes": 81350,
+    "sha256": "d8ba828e679710812d98da5cbe147b89bcf8ffb31c584a4d6746675619310f35"
+  },
+  {
+    "path": "Group_Project/Integrated_Presentation/.chart-data-P0Ccha/chart-data-snapshot.json",
+    "bytes": 1265,
+    "sha256": "9377995bd3993869c0d487ac3938c357785373a698d6e23f18cf8f40f821f9df"
+  },
+  {
+    "path": "Group_Project/Integrated_Presentation/.chart-data-tJfrFL/candidate.pptx",
+    "bytes": 81340,
+    "sha256": "1f8bfe741ce7d156c3601772c3cd4697e0cb66182b788dc8ff11175986f51b9d"
+  },
+  {
+    "path": "Group_Project/Integrated_Presentation/.chart-data-tJfrFL/chart-data-snapshot.json",
+    "bytes": 1265,
+    "sha256": "2105c0c1285ce306723cecd7eacd57acd491e519f6118c2b76e7208c456c5cb6"
+  },
+  {
+    "path": "Group_Project/Integrated_Presentation/README.md",
+    "bytes": 2491,
+    "sha256": "54e55cf31d9c76d16d4863019cc0fffa23c7076f72c5dac04c66d2c3dabab2d1"
+  },
+  {
+    "path": "Group_Project/Integrated_Presentation/Speaker_Notes.md",
+    "bytes": 13773,
+    "sha256": "df7ab889425516529c416c6f564e96ca6a1bca7e857733eb4c762faf523913dc"
+  },
+  {
+    "path": "Group_Project/Integrated_Presentation/build/candidate.pptx",
+    "bytes": 77594,
+    "sha256": "b13b178092f1604d88f583409472faa1fd2dfd563a94637bf242edff965c1334"
+  },
+  {
+    "path": "Group_Project/Integrated_Presentation/build/candidate.pptx.inspect.ndjson",
+    "bytes": 38224,
+    "sha256": "e049b3d4da88b14202f71bf3fef0ddb6c999c83f725b78b1c46185548d4bd5c1"
+  },
+  {
+    "path": "Group_Project/Integrated_Presentation/build/data.json",
+    "bytes": 106026,
+    "sha256": "28458178b63b986cb016b31e2fb88d193abeb35b6bcc07c406cfd98ab3bbde62"
+  },
+  {
+    "path": "Group_Project/Integrated_Presentation/build/deck.mjs",
+    "bytes": 18323,
+    "sha256": "f74366c4414fd7e4f35d69f03387f171b570a92bbc321784968bd7c1e7faef1c"
+  },
+  {
+    "path": "Group_Project/Integrated_Presentation/build/export.mjs",
+    "bytes": 1762,
+    "sha256": "6adbc513b21f6170a59dcbbcdc260b84f083664a1023f73eafb747036a24757c"
+  },
+  {
+    "path": "Group_Project/Integrated_Presentation/build/validation.json",
+    "bytes": 7496,
+    "sha256": "e682cf682d3559b1c0a4e521047be1ac9f6430e2bee0ec2652b86cab3507f5df"
+  },
+  {
+    "path": "Group_Project/Integrated_Presentation/export/LSGI3245_Integrated_Rehearsal.pptx",
+    "bytes": 81350,
+    "sha256": "d8ba828e679710812d98da5cbe147b89bcf8ffb31c584a4d6746675619310f35"
+  },
+  {
+    "path": "Group_Project/LSGI3245 Final Project Instruction2026-2027.pdf",
+    "bytes": 907465,
+    "sha256": "a1ae448e9200ce4143ef987624f64c12c197ba0542164c2dd0da4d19bc9e5e14"
+  },
+  {
+    "path": "Group_Project/LSGI3245_shr_Part_D.zip",
+    "bytes": 2990313,
+    "sha256": "dc70dc0c7200ea87db876a7cd8dc994fd15f161a3f1b20a1965388622fb24ddb"
+  },
+  {
+    "path": "Group_Project/分工.jpg",
+    "bytes": 123572,
+    "sha256": "dfe42a786d13f356d20a9b406d3ee2e37a7d98372f4a4ec0d27ab528aac73c2e"
+  },
+  {
+    "path": "Local_Archive_2026-11-16/historical_A_Deliverables_README.md",
+    "bytes": 3316,
+    "sha256": "bb8a606e8fb3266fe46310d2962c94c2989b72297ea36acbaed7f4825ffdd024"
+  }
+]

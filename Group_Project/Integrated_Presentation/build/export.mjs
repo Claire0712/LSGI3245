@@ -1,0 +1,11 @@
+import fs from 'node:fs/promises';
+import {Presentation,PresentationFile} from '@oai/artifact-tool';
+import {batch1,batch2,batch3,txt} from './deck.mjs';
+import {finalizePresentation} from '/Users/zhangshizhuo/.codex/plugins/cache/openai-primary-runtime/presentations/26.1104.22356/skills/presentations/container_tools/artifact_tool_utils.mjs';
+const p=Presentation.create({slideSize:{width:1280,height:720}});p.slides.add();
+let s=p.slides.add();s.background.fill='#102A43';txt(s,'Sports and outdoor facilities\nin Hong Kong',70,170,1130,190,58,'#FFFFFF',true);txt(s,'Spatial distribution and local availability',74,390,1100,60,28,'#A7D9D4');txt(s,'LSGI3245  /  Group presentation  /  17 November 2026',74,580,1100,50,21,'#FFFFFF');
+await batch1({presentation:p});await batch2({presentation:p});await batch3({presentation:p});
+const root='/Users/zhangshizhuo/Desktop/LSGI/LSGI3245/Group_Project/Integrated_Presentation';
+await (await PresentationFile.exportPptx(p)).save(root+'/build/candidate.pptx');
+const skill='/Users/zhangshizhuo/.codex/plugins/cache/openai-primary-runtime/presentations/26.1104.22356/skills/presentations';
+console.log(await finalizePresentation({workspaceDir:root,candidatePath:root+'/build/candidate.pptx',finalPath:root+'/export/LSGI3245_Integrated_Rehearsal.pptx',pythonExecutable:'/Users/zhangshizhuo/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3',integrityValidatorPath:skill+'/container_tools/inspect_presentation_package_integrity.py',layoutValidatorPath:skill+'/container_tools/inspect_presentation_layout_geometry.py',explicitTotalSlideCount:17,requiredNativeChartOwnerSlides:[12,13],materializeLiteralChartWorkbooks:true,verifyArtifactToolImport:true,receiptPath:root+'/build/validation.json'}));
