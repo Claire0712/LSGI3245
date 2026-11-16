@@ -2,6 +2,12 @@
 
 用于集中管理 LSGI3245 课程小组项目、代码及学习资料，让组员在同一个仓库提交、检查和整合工作。
 
+## 11 月 17 日演示版本
+
+当前以用户指定的 Canva 最终稿为准，已保存 [21 页 PPT、PDF 与版本说明](Group_Project/Final_Presentation/README.md)。E 使用泳池案例，位于第 17–20 页。旧 feat/integrated-presentation 分支中的篮球排练稿和讲稿仅作历史参考。
+
+本次导出仍含模板页及 D 的 775 条旧结果。D 正在更新为 781 条；更新完成后需重新导出文件。具体差异见上述版本说明。
+
 ## 当前目录
 
 | 路径 | 内容 |
@@ -73,4 +79,4 @@ git push -u origin feat/your-name-task
 
 ## 运行说明
 
-当前仓库主要包含课程资料和项目说明，尚无可运行的项目实现，也没有配置依赖或自动化测试。后续加入代码时，请在此补充安装、数据库初始化、运行和验证步骤。
+数据库建表、加载和查询代码位于 B_Deliverables.zip、Group_Project/LSGI3245_C_Part.zip 和 Group_Project/LSGI3245_shr_Part_D.zip。请按各包说明运行。D 原包的实测使用 775 条旧快照，B 包提供 781 条对照结果；最终全组数据库是否完整重跑仍需确认。
