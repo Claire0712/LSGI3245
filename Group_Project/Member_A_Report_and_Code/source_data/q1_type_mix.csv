@@ -1,0 +1,145 @@
+district_name,facility_type,facility_count,district_total,p
+Central and Western,Badminton Court,5,40,0.125
+Central and Western,Basketball Court,15,40,0.375
+Central and Western,Country Park,2,40,0.05
+Central and Western,Fitness Room,5,40,0.125
+Central and Western,"Parks, Zoos and Gardens",11,40,0.275
+Central and Western,Sports Ground,0,40,0
+Central and Western,Swimming Pool,2,40,0.05
+Central and Western,Tennis Court,0,40,0
+Eastern,Badminton Court,6,45,0.13333333333333333
+Eastern,Basketball Court,19,45,0.4222222222222222
+Eastern,Country Park,1,45,0.022222222222222223
+Eastern,Fitness Room,4,45,0.08888888888888889
+Eastern,"Parks, Zoos and Gardens",6,45,0.13333333333333333
+Eastern,Sports Ground,1,45,0.022222222222222223
+Eastern,Swimming Pool,4,45,0.08888888888888889
+Eastern,Tennis Court,4,45,0.08888888888888889
+Islands,Badminton Court,5,33,0.15151515151515152
+Islands,Basketball Court,12,33,0.36363636363636365
+Islands,Country Park,3,33,0.09090909090909091
+Islands,Fitness Room,4,33,0.12121212121212122
+Islands,"Parks, Zoos and Gardens",5,33,0.15151515151515152
+Islands,Sports Ground,1,33,0.030303030303030304
+Islands,Swimming Pool,2,33,0.06060606060606061
+Islands,Tennis Court,1,33,0.030303030303030304
+Kowloon City,Badminton Court,4,51,0.0784313725490196
+Kowloon City,Basketball Court,30,51,0.5882352941176471
+Kowloon City,Country Park,0,51,0
+Kowloon City,Fitness Room,4,51,0.0784313725490196
+Kowloon City,"Parks, Zoos and Gardens",4,51,0.0784313725490196
+Kowloon City,Sports Ground,2,51,0.0392156862745098
+Kowloon City,Swimming Pool,3,51,0.058823529411764705
+Kowloon City,Tennis Court,4,51,0.0784313725490196
+Kwai Tsing,Badminton Court,9,60,0.15
+Kwai Tsing,Basketball Court,23,60,0.38333333333333336
+Kwai Tsing,Country Park,0,60,0
+Kwai Tsing,Fitness Room,8,60,0.13333333333333333
+Kwai Tsing,"Parks, Zoos and Gardens",8,60,0.13333333333333333
+Kwai Tsing,Sports Ground,3,60,0.05
+Kwai Tsing,Swimming Pool,4,60,0.06666666666666667
+Kwai Tsing,Tennis Court,5,60,0.08333333333333333
+Kwun Tong,Badminton Court,10,53,0.18867924528301888
+Kwun Tong,Basketball Court,22,53,0.41509433962264153
+Kwun Tong,Country Park,0,53,0
+Kwun Tong,Fitness Room,6,53,0.11320754716981132
+Kwun Tong,"Parks, Zoos and Gardens",5,53,0.09433962264150944
+Kwun Tong,Sports Ground,1,53,0.018867924528301886
+Kwun Tong,Swimming Pool,3,53,0.05660377358490566
+Kwun Tong,Tennis Court,6,53,0.11320754716981132
+North,Badminton Court,10,58,0.1724137931034483
+North,Basketball Court,25,58,0.43103448275862066
+North,Country Park,4,58,0.06896551724137931
+North,Fitness Room,5,58,0.08620689655172414
+North,"Parks, Zoos and Gardens",8,58,0.13793103448275862
+North,Sports Ground,2,58,0.034482758620689655
+North,Swimming Pool,2,58,0.034482758620689655
+North,Tennis Court,2,58,0.034482758620689655
+Sai Kung,Badminton Court,4,39,0.10256410256410256
+Sai Kung,Basketball Court,10,39,0.2564102564102564
+Sai Kung,Country Park,4,39,0.10256410256410256
+Sai Kung,Fitness Room,6,39,0.15384615384615385
+Sai Kung,"Parks, Zoos and Gardens",9,39,0.23076923076923078
+Sai Kung,Sports Ground,2,39,0.05128205128205128
+Sai Kung,Swimming Pool,2,39,0.05128205128205128
+Sai Kung,Tennis Court,2,39,0.05128205128205128
+Sha Tin,Badminton Court,7,47,0.14893617021276595
+Sha Tin,Basketball Court,12,47,0.2553191489361702
+Sha Tin,Country Park,2,47,0.0425531914893617
+Sha Tin,Fitness Room,7,47,0.14893617021276595
+Sha Tin,"Parks, Zoos and Gardens",9,47,0.19148936170212766
+Sha Tin,Sports Ground,2,47,0.0425531914893617
+Sha Tin,Swimming Pool,3,47,0.06382978723404255
+Sha Tin,Tennis Court,5,47,0.10638297872340426
+Sham Shui Po,Badminton Court,6,47,0.1276595744680851
+Sham Shui Po,Basketball Court,23,47,0.48936170212765956
+Sham Shui Po,Country Park,0,47,0
+Sham Shui Po,Fitness Room,4,47,0.0851063829787234
+Sham Shui Po,"Parks, Zoos and Gardens",7,47,0.14893617021276595
+Sham Shui Po,Sports Ground,1,47,0.02127659574468085
+Sham Shui Po,Swimming Pool,3,47,0.06382978723404255
+Sham Shui Po,Tennis Court,3,47,0.06382978723404255
+Southern,Badminton Court,5,25,0.2
+Southern,Basketball Court,6,25,0.24
+Southern,Country Park,2,25,0.08
+Southern,Fitness Room,3,25,0.12
+Southern,"Parks, Zoos and Gardens",6,25,0.24
+Southern,Sports Ground,1,25,0.04
+Southern,Swimming Pool,1,25,0.04
+Southern,Tennis Court,1,25,0.04
+Tai Po,Badminton Court,6,41,0.14634146341463414
+Tai Po,Basketball Court,15,41,0.36585365853658536
+Tai Po,Country Park,2,41,0.04878048780487805
+Tai Po,Fitness Room,6,41,0.14634146341463414
+Tai Po,"Parks, Zoos and Gardens",7,41,0.17073170731707318
+Tai Po,Sports Ground,1,41,0.024390243902439025
+Tai Po,Swimming Pool,2,41,0.04878048780487805
+Tai Po,Tennis Court,2,41,0.04878048780487805
+Tsuen Wan,Badminton Court,6,39,0.15384615384615385
+Tsuen Wan,Basketball Court,17,39,0.4358974358974359
+Tsuen Wan,Country Park,1,39,0.02564102564102564
+Tsuen Wan,Fitness Room,4,39,0.10256410256410256
+Tsuen Wan,"Parks, Zoos and Gardens",3,39,0.07692307692307693
+Tsuen Wan,Sports Ground,1,39,0.02564102564102564
+Tsuen Wan,Swimming Pool,2,39,0.05128205128205128
+Tsuen Wan,Tennis Court,5,39,0.1282051282051282
+Tuen Mun,Badminton Court,7,43,0.16279069767441862
+Tuen Mun,Basketball Court,15,43,0.3488372093023256
+Tuen Mun,Country Park,1,43,0.023255813953488372
+Tuen Mun,Fitness Room,5,43,0.11627906976744186
+Tuen Mun,"Parks, Zoos and Gardens",7,43,0.16279069767441862
+Tuen Mun,Sports Ground,2,43,0.046511627906976744
+Tuen Mun,Swimming Pool,3,43,0.06976744186046512
+Tuen Mun,Tennis Court,3,43,0.06976744186046512
+Wan Chai,Badminton Court,4,27,0.14814814814814814
+Wan Chai,Basketball Court,7,27,0.25925925925925924
+Wan Chai,Country Park,1,27,0.037037037037037035
+Wan Chai,Fitness Room,2,27,0.07407407407407407
+Wan Chai,"Parks, Zoos and Gardens",6,27,0.2222222222222222
+Wan Chai,Sports Ground,2,27,0.07407407407407407
+Wan Chai,Swimming Pool,2,27,0.07407407407407407
+Wan Chai,Tennis Court,3,27,0.1111111111111111
+Wong Tai Sin,Badminton Court,7,37,0.1891891891891892
+Wong Tai Sin,Basketball Court,13,37,0.35135135135135137
+Wong Tai Sin,Country Park,0,37,0
+Wong Tai Sin,Fitness Room,3,37,0.08108108108108109
+Wong Tai Sin,"Parks, Zoos and Gardens",8,37,0.21621621621621623
+Wong Tai Sin,Sports Ground,1,37,0.02702702702702703
+Wong Tai Sin,Swimming Pool,2,37,0.05405405405405406
+Wong Tai Sin,Tennis Court,3,37,0.08108108108108109
+Yau Tsim Mong,Badminton Court,7,37,0.1891891891891892
+Yau Tsim Mong,Basketball Court,15,37,0.40540540540540543
+Yau Tsim Mong,Country Park,0,37,0
+Yau Tsim Mong,Fitness Room,4,37,0.10810810810810811
+Yau Tsim Mong,"Parks, Zoos and Gardens",7,37,0.1891891891891892
+Yau Tsim Mong,Sports Ground,0,37,0
+Yau Tsim Mong,Swimming Pool,2,37,0.05405405405405406
+Yau Tsim Mong,Tennis Court,2,37,0.05405405405405406
+Yuen Long,Badminton Court,8,57,0.14035087719298245
+Yuen Long,Basketball Court,27,57,0.47368421052631576
+Yuen Long,Country Park,2,57,0.03508771929824561
+Yuen Long,Fitness Room,6,57,0.10526315789473684
+Yuen Long,"Parks, Zoos and Gardens",6,57,0.10526315789473684
+Yuen Long,Sports Ground,2,57,0.03508771929824561
+Yuen Long,Swimming Pool,4,57,0.07017543859649122
+Yuen Long,Tennis Court,2,57,0.03508771929824561

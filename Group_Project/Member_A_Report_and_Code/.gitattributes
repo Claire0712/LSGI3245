@@ -1,0 +1,4 @@
+# Preserve the byte-exact project CSV snapshot, including its CRLF line endings.
+source_data/*.csv -text whitespace=cr-at-eol
+# Generated map paths are reviewed as figures rather than huge line diffs.
+svg/*.svg -diff linguist-generated=true

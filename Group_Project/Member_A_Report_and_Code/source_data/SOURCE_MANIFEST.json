@@ -1,0 +1,15 @@
+{
+  "source_repository": "https://github.com/Claire0712/LSGI3245",
+  "source_commit": "452698bf0bf9bebe8203e093ee84c9cb3f34f9dc",
+  "retrieved_on": "2026-11-30",
+  "facility_records": 781,
+  "districts": 18,
+  "facility_ids": "1-based record order in Facilities_master_781.csv; other team databases may use different IDs",
+  "data_files": {
+    "Facilities_master_781.csv": "a76c5df51342fe291d69ee94b4853df0f4612a5a6e03c4b656e7ab2b38a90147",
+    "hk_admin_wkt.csv": "3ae93e2143d6a0e5a39bab5f6b8b074d8f7a0f8c3e5dedbad3f0d0edb0fddd6f"
+  },
+  "boundary_preprocessing": "Source shapefile exported as WKT. Optional SQL applies ST_MakeValid, polygon extraction and ST_Multi as in C original loader. One self-intersection in Sha Tin is repaired; independent checks found no change in any facility assignment.",
+  "population_usage": "Not used by either Member A research question; census_cleaned.csv from the broader team snapshot is intentionally not bundled.",
+  "package_scope": "Member A figure/report code package; original facility and boundary inputs unchanged, derived/result CSVs are included separately."
+}

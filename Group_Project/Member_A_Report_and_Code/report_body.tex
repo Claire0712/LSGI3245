@@ -1,0 +1,107 @@
+\section{Research questions}
+
+Facility totals alone do not describe the range of recorded sport opportunities or the proximity of different sport types. This extension addresses two questions. \textbf{RQ1: How diverse and balanced is each district's mix of eight facility types, and which types are missing or dominant?} \textbf{RQ2: What proportion of badminton records has a basketball alternative within 500 or 800~m, how does this compare with the reverse direction, and how sensitive is the comparison to the distance threshold?} Here, an ``alternative'' means a nearby opposite-type database record; it does not imply observed user choice or substitution.
+
+\section{Data and study area}
+The analysis uses the frozen project snapshot retrieved on 30 November 2026: 781 facility records and polygons for Hong Kong's 18 districts. The eight categories are Badminton Court, Basketball Court, Tennis Court, Country Park, Fitness Room, Parks, Zoos and Gardens, Sports Ground, and Swimming Pool. These are database entries rather than counts of individual courts or equivalent service capacities. The snapshot is not a current inventory.
+
+RQ1 uses 779 records strictly assigned to district polygons. East Coast Park (Phase 1) and Tsing Bik Sitting-out Area are not covered by any supplied polygon; they remain in the source but are excluded from district denominators. RQ2 uses all 116 badminton and 306 basketball records without a district-assignment filter. Figure~\ref{fig:a-study-area} provides their spatial context. Maps use the Hong Kong 1980 Grid (EPSG:2326) and the supplied district boundaries, with no external basemap. Population data are not used as a denominator.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{pdf/Fig01_study_area.pdf}
+\caption{Recorded badminton and basketball facilities in Hong Kong. The two maps show 116 badminton and 306 basketball records at identical extents in EPSG:2326. All records are retained, including coincident coordinates, so overlapping symbols need not represent a single record. The supplied district polygons provide geographic context.}
+\label{fig:a-study-area}
+\end{figure}
+
+\section{Related work}
+\subsection{RQ1: composition, balance and effective diversity}
+Shannon's entropy measures uncertainty in a probability distribution and reaches its maximum when categories are equally represented~\cite{shannon1948}. This provides a formal basis for considering record shares alongside the number of types present. Hill~\cite{hill1973} develops a family of diversity measures that can be expressed as effective numbers of categories. Jost~\cite{jost2006} clarifies the distinction between entropy and diversity: exponentiating Shannon entropy gives the number of equally common categories producing the same entropy.
+
+These foundations are adapted here from general information theory and ecological diversity to facility-record composition. Normalized entropy provides a common scale across districts, while effective types gives a more intuitive interpretation. Neither transformation makes unlike facilities equivalent in capacity; it describes the distribution of the chosen record units. Reporting missing types and dominant shares alongside the index keeps the composition behind each score visible.
+
+\subsection{RQ2: spatial proximity versus accessibility}
+Geurs and van Wee~\cite{geurs2004} review accessibility measures and the trade-offs between theoretical validity, interpretability and data requirements, including individual space--time constraints. In a directly relevant sports study, Xiao et al.~\cite{xiao2022} develop a multi-preference Gaussian two-step floating catchment area method for Dongguan, incorporating travel modes, catchments and age-specific preferences. Their study illustrates how sports accessibility can depend on more than facility locations.
+
+The present analysis addresses a narrower relationship: proximity between existing records of two sport types. It does not reproduce a floating catchment model or estimate resident access. The 500 and 800~m thresholds are explicit analytical scenarios for local proximity and sensitivity, not validated walking standards. Measuring both directions matters because the origin populations differ: many badminton origins may be close to basketball even when a smaller share of basketball origins is close to badminton.
+
+\section{Methods and analysis design}
+\subsection{RQ1: strict assignment and district composition}
+The SQL uses \texttt{ST\_Covers} to assign facility points to district polygons, including their boundaries. Any multiple match is resolved once using the smallest district identifier and retained in the audit; no 15~m tolerance is applied. A self-intersection in the supplied Sha Tin polygon is repaired, with no facility-assignment changes in the stored verification. A cross join constructs all $18\times8=144$ district--type cells, retaining zero counts.
+
+For district $d$, let $n_{dt}$ be its count of type $t$, $n_d=\sum_{t=1}^{8}n_{dt}$, and $p_{dt}=n_{dt}/n_d$. We calculate
+\begin{equation}
+H_d=-\sum_{t=1}^{8}p_{dt}\ln p_{dt},\qquad
+D_d=\frac{H_d}{\ln 8},\qquad
+N_{\mathrm{eff},d}=\exp(H_d).
+\end{equation}
+Zero shares contribute zero. For nonempty districts, $D_d$ ranges from zero for one type to one for equal shares of all eight types. Effective types translates the same entropy into an equivalent number of equally common types. Empty districts would receive zero by SQL convention, although none occurs here. Missing categories and all tied dominant categories are reported separately. The comparison is descriptive: no optimal target mix is assumed.
+
+\subsection{RQ2: directed nearest-opposite-type distances}
+For each origin $i$ of type $A$, a lateral join selects the nearest record $j$ of the other type $B$. \texttt{ST\_Distance} on WGS~84 geography values computes spheroidal distance in metres; equal distances are resolved by target facility identifier. Candidate records may lie across district boundaries. Define
+\begin{equation}
+d_i^{A\to B}=\min_{j\in B}\operatorname{dist}_{\mathrm{WGS84}}(i,j),
+\qquad
+C_{A\to B}(r)=\frac{100}{N_A}
+\sum_{i\in A}\mathbf{1}\!\left(d_i^{A\to B}\le r\right).
+\end{equation}
+The denominator $N_A$ includes every origin of that type; unavailable distances are audited separately. All 422 origins have measured nearest records. Threshold comparisons use unrounded distances and include equality. Distances at most 0.1~m are flagged as a coordinate co-location proxy.
+
+The analysis design compares both directions at $r=500$ and $800$~m, then examines the entire empirical distance distribution. The main cumulative plot spans 0--10~km and an inset shows 0--1000~m; zero distances and the long-distance tail remain included. A supplementary breakdown groups basketball origins farther than 800~m by their strictly assigned districts. It retains the unrestricted nearest-badminton search, includes zero-count districts, and orders district bars by descending count, then descending share.
+
+\subsection{Reproducibility and checks}
+The frozen SQL outputs retain the 144 composition cells and all 422 directed links. The supplied verification checks the 779 assignments, district summaries, threshold counts, and monotonicity when the radius increases. A separate CSV calculation with Shapely and \texttt{pyproj.Geod} reproduces the outputs within the stated numerical tolerances; it can share underlying geometric algorithms with PostGIS. These are computational checks and deterministic sensitivity comparisons, not randomized experiments or causal tests.
+
+\section{Results}
+\subsection{RQ1: district diversity and dominant types}
+Sha Tin has the highest normalized diversity ($D=0.920917$, 47 records; 6.79 effective types), followed by Wan Chai ($0.919331$, 27; 6.76) and Sai Kung ($0.913439$, 39; 6.68). Their scores are close. Kowloon City ranks lowest ($D=0.675373$, 51 records; 4.07 effective types): basketball contributes 30 records, or 58.82\%. Thus, more records do not necessarily imply a more balanced mix.
+
+Eleven districts contain all eight types, five contain seven, and two contain six. Central and Western lacks Sports Ground and Tennis Court records; Yau Tsim Mong lacks Country Park and Sports Ground records. Figure~\ref{fig:a-diversity} combines the complete composition matrix with the diversity ranking. Its shared colour scale distinguishes within-district shares from the counts printed in each cell.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{pdf/Fig02_district_diversity.pdf}
+\caption{Composition and diversity of eight facility types across 18 districts, using 779 strictly assigned records. Heatmap colour indicates within-district record share on a common 0--60\% scale; cell numerals give counts, including zeros. Rows are sorted by decreasing normalized Shannon diversity, shown alongside on the full 0--1 scale.}
+\label{fig:a-diversity}
+\end{figure}
+
+\subsection{RQ2: directional differences and threshold sensitivity}
+Table~\ref{tab:a-proximity} shows higher matched proportions for badminton origins at both thresholds. At 500~m, badminton-to-basketball coverage exceeds the reverse direction by 27.83 percentage points; at 800~m, the difference is 15.51 points. Increasing the radius adds two matched badminton origins and 43 matched basketball origins, corresponding to increases of 1.72 and 14.05 percentage points.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Origins with a nearest opposite-type record within each threshold. Percentages use all origins of the specified type.}
+\label{tab:a-proximity}
+\begin{tabular}{lrrr}
+\toprule
+Origin $\to$ alternative & Origins & Within 500~m & Within 800~m\\
+\midrule
+Badminton $\to$ basketball & 116 & 110 (94.83\%) & 112 (96.55\%)\\
+Basketball $\to$ badminton & 306 & 205 (66.99\%) & 248 (81.05\%)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The median nearest distance is 0.00~m for badminton origins and 307.11~m for basketball origins; the respective 90th percentiles are 199.97 and 1512.92~m. Both directions contain 102 co-location-proxy records, all with zero distance in this snapshot, but their shares differ: 87.93\% versus 33.33\%. Figure~\ref{fig:a-proximity} preserves this mass at zero. Maximum distances are 3.270 and 9.573~km, respectively; the main plot includes both tails.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{pdf/Fig03_directional_complementarity.pdf}
+\caption{Directional proximity between badminton and basketball records. Panel (a) compares matched proportions at 500 and 800~m with record counts. Panel (b) shows empirical cumulative distributions of WGS~84 spheroidal nearest-opposite-type distance over 0--10~km; the inset expands 0--1000~m. All 422 origins and zero distances are retained.}
+\label{fig:a-proximity}
+\end{figure}
+
+Of the 306 basketball origins, 248 (81.05\%) are within 800~m of badminton and 58 (18.95\%) are farther away. All basketball origins have exactly one strict district match. The supplementary breakdown in Figure~\ref{fig:a-spatial} locates the latter records: North contains 14 of its 25 basketball origins (56.00\%), while Tai Po and Yuen Long each contain seven, from denominators of 15 and 27. Equal counts therefore need not imply equal district shares.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{pdf/Fig04_spatial_gaps.pdf}
+\caption{Basketball origins classified by nearest badminton distance: 248 within 800~m and 58 farther than 800~m. The map uses EPSG:2326; thresholds use WGS~84 spheroidal distances. District bars count origins farther than 800~m, with numerator/total labels and a zero baseline. Districts group origins only; opposite-type candidates remain unrestricted.}
+\label{fig:a-spatial}
+\end{figure}
+
+\FloatBarrier
+\section{Interpretation and limitations}
+RQ1 identifies differences in the recorded mix, with equally weighted entries that can differ greatly in scale and capacity. Missing records inside a district do not rule out nearby options across its border. RQ2 identifies a directional pattern consistent with unequal numbers and spatial distributions of the two types; it does not establish adequate provision or actual cross-sport use. Co-location may reflect shared venues or common geocoding, rather than independent capacities.
+
+Neither analysis includes travel networks, barriers, entrances, booking, fees, opening hours, or user preferences. Consequently, spheroidal proximity should not be called walking accessibility. The district breakdown concerns facility origins, not residents, population coverage or unmet demand. These snapshot descriptions also cannot establish causal effects on participation, health or spatial equity.

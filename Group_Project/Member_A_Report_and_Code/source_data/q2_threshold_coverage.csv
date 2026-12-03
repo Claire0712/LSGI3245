@@ -1,0 +1,5 @@
+source_facility_type,opposite_facility_type,threshold_m,source_record_count,within_threshold_count,within_threshold_pct,outside_threshold_count,no_measured_nearest_count
+Badminton Court,Basketball Court,500,116,110,94.8275862068965517,6,0
+Badminton Court,Basketball Court,800,116,112,96.5517241379310345,4,0
+Basketball Court,Badminton Court,500,306,205,66.9934640522875817,101,0
+Basketball Court,Badminton Court,800,306,248,81.0457516339869281,58,0
