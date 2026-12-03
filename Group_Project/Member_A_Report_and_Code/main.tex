@@ -1,0 +1,38 @@
+% Compile with XeLaTeX or tectonic. All graphics are vector PDF.
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=18mm,headheight=14pt]{geometry}
+\usepackage{fontspec}
+\setmainfont{texgyrepagella-regular.otf}[BoldFont=texgyrepagella-bold.otf,ItalicFont=texgyrepagella-italic.otf,BoldItalicFont=texgyrepagella-bolditalic.otf]
+\setsansfont{texgyreheros-regular.otf}[BoldFont=texgyreheros-bold.otf]
+\usepackage{microtype,graphicx,booktabs,tabularx,amsmath,amssymb,enumitem}
+\usepackage{xcolor,titlesec,fancyhdr,caption,float,placeins,needspace}
+\definecolor{navy}{HTML}{354A68}
+\usepackage[colorlinks=true,linkcolor=navy,citecolor=navy,urlcolor=navy]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Member A: facility diversity and cross-type proximity},pdfauthor={ZHANG Shizhuo}}
+\titleformat{\section}{\large\sffamily\bfseries\color{navy}}{\thesection}{.6em}{}
+\titleformat{\subsection}{\normalsize\sffamily\bfseries\color{navy}}{\thesubsection}{.6em}{}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{3em}
+\setlist{nosep,leftmargin=*}
+\AddToHook{cmd/section/before}{\Needspace{7\baselineskip}}
+\AddToHook{cmd/subsection/before}{\Needspace{5\baselineskip}}
+\makeatletter\setlength{\@fptop}{0pt}\makeatother
+\renewcommand{\arraystretch}{1.18}
+\captionsetup{font=small,labelfont=bf,skip=6pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily LSGI3245 | Group 1 | Member A}
+\fancyhead[R]{\small\sffamily Diversity and cross-type proximity}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\raggedbottom
+\begin{document}
+{\sffamily\fontsize{22}{26}\selectfont\bfseries Facility diversity and cross-type\\proximity in Hong Kong\par}
+\vspace{5pt}
+{\sffamily ZHANG Shizhuo \quad 24099839d \quad Member A\par}
+\vspace{9pt}
+\input{report_body}
+\FloatBarrier
+\input{references}
+\end{document}

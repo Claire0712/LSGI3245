@@ -1,0 +1,218 @@
+{
+  "palette": {
+    "badminton": "#AACDEB",
+    "basketball": "#FB9587",
+    "ink": "#28313B",
+    "badminton_line": "#416DB5",
+    "basketball_line": "#BC655C",
+    "navy": "#284976",
+    "muted": "#AEB9C7",
+    "land": "#F5F6F8",
+    "border": "#B5BECA",
+    "grid": "#E7EAF0",
+    "zero": "#F8F9FC"
+  },
+  "figures": {
+    "Fig01_study_area": {
+      "drawn_width_mm": 180,
+      "placed_width_mm": 180,
+      "draw_scale": 1,
+      "height_mm": 102.0,
+      "font_sizes": [
+        [
+          11.5,
+          11.5,
+          2,
+          "a",
+          "ok"
+        ],
+        [
+          8.5,
+          8.5,
+          2,
+          "Badminton records (n = 116)",
+          "ok"
+        ],
+        [
+          8.0,
+          8.0,
+          4,
+          "10 km",
+          "ok"
+        ],
+        [
+          6.8,
+          6.8,
+          8,
+          "New Territories",
+          "ok"
+        ]
+      ],
+      "font_violations": 0,
+      "png_dpi": 300
+    },
+    "Fig02_district_diversity": {
+      "drawn_width_mm": 180,
+      "placed_width_mm": 180,
+      "draw_scale": 1,
+      "height_mm": 178.0,
+      "font_sizes": [
+        [
+          11.5,
+          11.5,
+          2,
+          "a",
+          "ok"
+        ],
+        [
+          9.0,
+          9.0,
+          2,
+          "Diversity, $D$",
+          "ok"
+        ],
+        [
+          8.5,
+          8.5,
+          14,
+          "0.0",
+          "ok"
+        ],
+        [
+          8.0,
+          8.0,
+          52,
+          "Badminton",
+          "ok"
+        ],
+        [
+          7.8,
+          7.8,
+          144,
+          "7",
+          "ok"
+        ],
+        [
+          7.3,
+          7.3,
+          18,
+          "0.921",
+          "ok"
+        ]
+      ],
+      "font_violations": 0,
+      "png_dpi": 300
+    },
+    "Fig03_directional_complementarity": {
+      "drawn_width_mm": 180,
+      "placed_width_mm": 180,
+      "draw_scale": 1,
+      "height_mm": 105.0,
+      "font_sizes": [
+        [
+          11.5,
+          11.5,
+          2,
+          "a",
+          "ok"
+        ],
+        [
+          9.0,
+          9.0,
+          4,
+          "Distance threshold",
+          "ok"
+        ],
+        [
+          8.5,
+          8.5,
+          38,
+          "500 m",
+          "ok"
+        ],
+        [
+          8.0,
+          8.0,
+          4,
+          "94.83%",
+          "ok"
+        ],
+        [
+          7.4,
+          7.4,
+          4,
+          "110\nof 116",
+          "ok"
+        ],
+        [
+          7.0,
+          7.0,
+          1,
+          "Distance (m)",
+          "ok"
+        ],
+        [
+          6.5,
+          6.5,
+          12,
+          "0",
+          "ok"
+        ]
+      ],
+      "font_violations": 0,
+      "png_dpi": 300
+    },
+    "Fig04_spatial_gaps": {
+      "drawn_width_mm": 180,
+      "placed_width_mm": 180,
+      "draw_scale": 1,
+      "height_mm": 133.0,
+      "font_sizes": [
+        [
+          11.5,
+          11.5,
+          2,
+          "a",
+          "ok"
+        ],
+        [
+          8.5,
+          8.5,
+          10,
+          "0",
+          "ok"
+        ],
+        [
+          8.4,
+          8.4,
+          1,
+          "Records >800 m",
+          "ok"
+        ],
+        [
+          8.0,
+          8.0,
+          6,
+          "New Territories",
+          "ok"
+        ],
+        [
+          7.4,
+          7.4,
+          36,
+          "North",
+          "ok"
+        ],
+        [
+          7.1,
+          7.1,
+          18,
+          "14/25",
+          "ok"
+        ]
+      ],
+      "font_violations": 0,
+      "png_dpi": 300
+    }
+  }
+}

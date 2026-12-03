@@ -1,0 +1,13 @@
+# Local environments and bytecode
+.venv/
+tmp/
+__pycache__/
+*.py[cod]
+
+# LaTeX intermediates; Member_A_Report.pdf is the published preview
+main.pdf
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz

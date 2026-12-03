@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "verification_date": "2026-12-02",
+  "q1": {
+    "district_rows_verified": 18,
+    "district_type_cells_verified": 144,
+    "input_facilities": 781,
+    "strict_matches": 779,
+    "exceptions": [
+      {
+        "facility_id": "601",
+        "facility_type": "Parks, Zoos and Gardens",
+        "facility_name": "East Coast Park (Phase 1)",
+        "district_name": "",
+        "covering_districts": "0"
+      },
+      {
+        "facility_id": "687",
+        "facility_type": "Parks, Zoos and Gardens",
+        "facility_name": "Tsing Bik Sitting-out Area",
+        "district_name": "",
+        "covering_districts": "0"
+      }
+    ],
+    "raw_geometry_issues": [
+      {
+        "district_id": 18,
+        "district_name": "Sha Tin",
+        "reason": "Ring Self-intersection[114.212391004 22.4276509430001]"
+      }
+    ],
+    "assignment_changes_after_repair": [],
+    "numeric_tolerance": 1e-10
+  },
+  "q2": {
+    "links_verified": 422,
+    "checks": [
+      {
+        "csv": "source_data/q2_facility_links.csv",
+        "rows_verified": 422,
+        "max_distance_error_m": 7.009475666563958e-09,
+        "status": "passed"
+      },
+      {
+        "csv": "source_data/q2_direction_summary.csv",
+        "rows_verified": 2,
+        "max_distance_error_m": 4.1509338188916445e-09,
+        "status": "passed"
+      },
+      {
+        "csv": "source_data/q2_threshold_coverage.csv",
+        "rows_verified": 4,
+        "max_distance_error_m": 0.0,
+        "status": "passed"
+      }
+    ],
+    "threshold_monotonicity": "PASS",
+    "distance_tolerance_m": 1e-05
+  },
+  "methods": "Independent CSV path with Shapely and pyproj.Geod; these can share underlying GEOS/geodesic algorithms with PostGIS."
+}

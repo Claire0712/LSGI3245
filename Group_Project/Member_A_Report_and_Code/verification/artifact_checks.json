@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "report_pages": 6,
+  "figures": [
+    {
+      "figure": "Fig01_study_area",
+      "width_mm": 179.9999222222222,
+      "png_pixels": [
+        2125,
+        1204
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_bytes": 1940273
+    },
+    {
+      "figure": "Fig02_district_diversity",
+      "width_mm": 179.9999222222222,
+      "png_pixels": [
+        2125,
+        2102
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_bytes": 52963
+    },
+    {
+      "figure": "Fig03_directional_complementarity",
+      "width_mm": 179.9999222222222,
+      "png_pixels": [
+        2125,
+        1240
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_bytes": 39413
+    },
+    {
+      "figure": "Fig04_spatial_gaps",
+      "width_mm": 179.9999222222222,
+      "png_pixels": [
+        2125,
+        1570
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_bytes": 1000936
+    }
+  ]
+}
